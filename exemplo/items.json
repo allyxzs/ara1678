@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Hydrogen",
+      "value": 120,
+      "secondary": 0
+    },
+    {
+      "name": "Methane",
+      "value": 50,
+      "secondary": 2.75
+    },
+    {
+      "name": "Gasoline",
+      "value": 44,
+      "secondary": 3.16
+    },
+    {
+      "name": "Diesel",
+      "value": 43,
+      "secondary": 3.18
+    },
+    {
+      "name": "Ethanol",
+      "value": 27,
+      "secondary": 1.91
+    },
+    {
+      "name": "Dry wood",
+      "value": 16,
+      "secondary": 1.6
+    }
+  ]
+}
